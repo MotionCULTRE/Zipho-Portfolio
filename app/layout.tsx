@@ -2,14 +2,17 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Ziphozenkosi Ndlovu | Youth Leadership & Health Advocacy",
+  title: "Ziphozenkosi Ndlovu | Research & Technology Communications",
   description:
-    "Portfolio for Ziphozenkosi Ndlovu, a youth leadership, health advocacy, and strategic communications professional.",
+    "Communications lead working across African-led clinical research, youth advocacy and African-language AI.",
   keywords: [
     "Ziphozenkosi Ndlovu",
     "youth leadership",
     "health advocacy",
     "strategic communications",
+    "research communications",
+    "African-language AI",
+    "science communication",
     "Zimbabwe",
     "UNDP Impact 2025",
   ],
@@ -20,16 +23,16 @@ export const metadata: Metadata = {
     apple: [{ url: "/favicon.png", type: "image/png", sizes: "256x256" }],
   },
   openGraph: {
-    title: "Ziphozenkosi Ndlovu | Youth Leadership & Health Advocacy",
+    title: "Ziphozenkosi Ndlovu | Research & Technology Communications",
     description:
-      "Youth leadership, health advocacy, strategic communications, and creative portfolio work rooted in Zimbabwe.",
+      "Communications lead working across African-led clinical research, youth advocacy and African-language AI.",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "Ziphozenkosi Ndlovu | Youth Leadership & Health Advocacy",
+    title: "Ziphozenkosi Ndlovu | Research & Technology Communications",
     description:
-      "Youth leadership, health advocacy, strategic communications, and creative portfolio work rooted in Zimbabwe.",
+      "Communications lead working across African-led clinical research, youth advocacy and African-language AI.",
   },
 };
 

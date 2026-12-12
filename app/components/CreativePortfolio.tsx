@@ -14,6 +14,70 @@ type CreativePortfolioProps = {
   posts: CreativePost[];
 };
 
+/**
+ * Recommended posts data — drop this into wherever you feed props to <CreativePortfolio />,
+ * or import it from a separate file. Replace empty `image` strings with real asset paths
+ * as you add screenshots / samples (e.g. "/portfolio/podcast-cover.jpg").
+ */
+export const CREATIVE_POSTS: CreativePost[] = [
+  {
+    title: "ACRN Podcast Series",
+    type: "Podcast Production",
+    description:
+      "Cover artwork, episode thumbnails, post-production editing, end screens, and multi-platform publishing across YouTube and every distribution channel. Recent series: Why Nigeria Built PVAC, Building Nigeria's Clinical Trials Engine, and Financing the Future.",
+    image: "/images/creative/posters-flyers.jpg",
+  },
+  {
+    title: "Conference & Campaign Video",
+    type: "Video Editing",
+    description:
+      "Lead editor on conference films and campaign video for ACRN and partners. Intros, outros, motion packages, and full post-production pipeline.",
+    image: "/images/creative/campaign-visuals.png",
+  },
+  {
+    title: "#NotInMyVillage",
+    type: "Campaign Identity",
+    description:
+      "Visual identity and rollout materials for the national campaign co-created with UNFPA Zimbabwe and the National AIDS Council, mobilising community gatekeepers against child marriage and teenage pregnancy.",
+    image: "/images/creative/campaign-visuals.png",
+  },
+  {
+    title: "ACRN Brand & Template System",
+    type: "Design Systems",
+    description:
+      "Editable template library for social media carousels, blog graphics, podcast artwork, press release layouts, video intros/outros, letterhead, and t-shirt mockups — so the whole team ships on-brand at speed.",
+    image: "/images/creative/designs-concepts.jpg",
+  },
+  {
+    title: "UN OSAA Publications",
+    type: "Publication Design",
+    description:
+      "Advocacy publications, infographics, posters, and digital assets for the Africa Dialogue Series 2025, OSAA annual reports, and the Academic Conference on Africa.",
+    image: "/images/creative/posters-flyers.jpg",
+  },
+  {
+    title: "SRHR Youth Summit Branding",
+    type: "Event Branding",
+    description:
+      "Event marks, theme concepts, badges, stage backdrops, and signage systems for youth health summits and the Youth Health Indaba at ZITF 2025.",
+    image: "/images/creative/event-logos-themes.png",
+  },
+  {
+    title: "ACRN Site Networks Collateral",
+    type: "Stakeholder Design",
+    description:
+      "Partner-facing materials communicating the reach, capacity, and credibility of ACRN's continental constellation of research sites to sponsors and investigators.",
+    image: "/images/creative/designs-concepts.jpg",
+  },
+  {
+    title: "Motion Culture Creations",
+    type: "Independent Practice",
+    description:
+      "Campaign identity, event branding, print, and motion work for civil society and private clients — an independent creative practice running since 2018.",
+    image: "/images/creative/event-logos-themes.png",
+  },
+];
+
 export default function CreativePortfolio({ posts }: CreativePortfolioProps) {
   const [selectedPost, setSelectedPost] = useState<CreativePost | null>(null);
 
